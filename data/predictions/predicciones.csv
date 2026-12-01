@@ -378,9 +378,9 @@ SP1-2627-Celta-Villarreal,SP1,2627,2026-11-29,Celta,Villarreal,dixon-coles,7de21
 SP1-2627-La_Coruna-Barcelona,SP1,2627,2026-11-29,La Coruna,Barcelona,dixon-coles,7de214e,ec27457,2026-11-23T07:30:48Z,0.1506,0.1851,0.6643,A,1,5,0.0975,0.1347,0.7678
 SP1-2627-Sociedad-Sevilla,SP1,2627,2026-11-29,Sociedad,Sevilla,dixon-coles,7de214e,ec27457,2026-11-23T07:30:48Z,0.5129,0.2384,0.2487,A,2,4,0.4516,0.2638,0.2846
 SP1-2627-Valencia-Osasuna,SP1,2627,2026-11-29,Valencia,Osasuna,dixon-coles,7de214e,ec27457,2026-11-23T07:30:48Z,0.4337,0.2736,0.2926,D,1,1,0.4513,0.2943,0.2544
-I1-2627-Cagliari-Milan,I1,2627,2026-11-30,Cagliari,Milan,dixon-coles,7de214e,d315e2a,2026-11-24T09:50:20Z,0.2238,0.2607,0.5155,,,,,,
-I1-2627-Lecce-Atalanta,I1,2627,2026-11-30,Lecce,Atalanta,dixon-coles,7de214e,d315e2a,2026-11-24T09:50:20Z,0.1892,0.2590,0.5518,,,,,,
-SP1-2627-Espanol-Getafe,SP1,2627,2026-11-30,Espanol,Getafe,dixon-coles,7de214e,d315e2a,2026-11-24T09:50:20Z,0.4295,0.3284,0.2422,,,,,,
+I1-2627-Cagliari-Milan,I1,2627,2026-11-30,Cagliari,Milan,dixon-coles,7de214e,d315e2a,2026-11-24T09:50:20Z,0.2238,0.2607,0.5155,A,0,1,0.1987,0.2505,0.5508
+I1-2627-Lecce-Atalanta,I1,2627,2026-11-30,Lecce,Atalanta,dixon-coles,7de214e,d315e2a,2026-11-24T09:50:20Z,0.1892,0.2590,0.5518,A,1,2,0.2269,0.2319,0.5412
+SP1-2627-Espanol-Getafe,SP1,2627,2026-11-30,Espanol,Getafe,dixon-coles,7de214e,d315e2a,2026-11-24T09:50:20Z,0.4295,0.3284,0.2422,D,0,0,0.4590,0.3021,0.2389
 E0-2627-Coventry-Ipswich,E0,2627,2026-12-01,Coventry,Ipswich,dixon-coles,7de214e,2084564,2026-11-25T08:26:48Z,0.4954,0.2355,0.2691,,,,,,
 E0-2627-Aston_Villa-Everton,E0,2627,2026-12-02,Aston Villa,Everton,dixon-coles,7de214e,9a1061e,2026-11-26T08:10:51Z,0.4786,0.2657,0.2557,,,,,,
 E0-2627-Bournemouth-Brighton,E0,2627,2026-12-02,Bournemouth,Brighton,dixon-coles,7de214e,9a1061e,2026-11-26T08:10:51Z,0.4195,0.2543,0.3262,,,,,,
@@ -438,3 +438,6 @@ SP1-2627-Ath_Bilbao-Real_Madrid,SP1,2627,2026-12-06,Ath Bilbao,Real Madrid,dixon
 SP1-2627-Ath_Madrid-Betis,SP1,2627,2026-12-06,Ath Madrid,Betis,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.5771,0.2238,0.1991,,,,,,
 SP1-2627-Getafe-Valencia,SP1,2627,2026-12-06,Getafe,Valencia,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3714,0.3297,0.2989,,,,,,
 SP1-2627-Osasuna-Elche,SP1,2627,2026-12-06,Osasuna,Elche,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.4471,0.2686,0.2843,,,,,,
+I1-2627-Fiorentina-Cagliari,I1,2627,2026-12-07,Fiorentina,Cagliari,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.5095,0.2618,0.2286,,,,,,
+I1-2627-Venezia-Sassuolo,I1,2627,2026-12-07,Venezia,Sassuolo,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.4661,0.2473,0.2866,,,,,,
+SP1-2627-Sevilla-Malaga,SP1,2627,2026-12-07,Sevilla,Malaga,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.5159,0.2423,0.2418,,,,,,
