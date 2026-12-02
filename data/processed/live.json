@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:00:00Z",
+ "updated": "2026-12-02T00:06:01Z",
  "since": "2026-10-20T19:12:01Z",
  "n_predictions": 415,
  "n_matches": 311,
@@ -231,9 +231,9 @@
   }
  ],
  "ucl": {
-  "n_predictions": 27,
-  "n_matches": 27,
-  "n_pending": 0,
+  "n_predictions": 36,
+  "n_matches": 36,
+  "n_pending": 9,
   "versions": [
    "7de214e+00a8b4b",
    "7de214e+73ca37f"
