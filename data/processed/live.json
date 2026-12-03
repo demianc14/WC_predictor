@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T21:36:27Z",
+ "updated": "2026-12-03T05:24:15Z",
  "since": "2026-10-20T19:12:01Z",
- "n_predictions": 415,
- "n_matches": 311,
- "n_pending": 60,
+ "n_predictions": 416,
+ "n_matches": 312,
+ "n_pending": 61,
  "all": {
   "n": 251,
   "model": {
@@ -231,9 +231,9 @@
   }
  ],
  "ucl": {
-  "n_predictions": 36,
-  "n_matches": 36,
-  "n_pending": 9,
+  "n_predictions": 45,
+  "n_matches": 45,
+  "n_pending": 18,
   "versions": [
    "7de214e+00a8b4b",
    "7de214e+73ca37f"
