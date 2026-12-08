@@ -393,54 +393,54 @@ E0-2627-Newcastle-Man_United,E0,2627,2026-12-02,Newcastle,Man United,dixon-coles
 SP1-2627-Barcelona-Ath_Madrid,SP1,2627,2026-12-02,Barcelona,Ath Madrid,dixon-coles,7de214e,9a1061e,2026-11-26T08:10:51Z,0.6302,0.1913,0.1785,H,2,1,0.6617,0.1766,0.1617
 SP1-2627-Sociedad-Real_Madrid,SP1,2627,2026-12-02,Sociedad,Real Madrid,dixon-coles,7de214e,9a1061e,2026-11-26T08:10:51Z,0.2025,0.2141,0.5834,A,0,4,0.1481,0.1726,0.6793
 E0-2627-Tottenham-Fulham,E0,2627,2026-12-03,Tottenham,Fulham,dixon-coles,7de214e,35ad748,2026-11-27T08:22:13Z,0.4223,0.2701,0.3076,D,1,1,0.5017,0.2710,0.2273
-D1-2627-Bayern_Munich-Paderborn,D1,2627,2026-12-04,Bayern Munich,Paderborn,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.8793,0.0803,0.0404,,,,,,
-F1-2627-Toulouse-Paris_SG,F1,2627,2026-12-04,Toulouse,Paris SG,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.2084,0.2225,0.5691,,,,,,
-I1-2627-Bologna-Roma,I1,2627,2026-12-04,Bologna,Roma,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.2787,0.2653,0.4560,,,,,,
-SP1-2627-Alaves-Espanol,SP1,2627,2026-12-04,Alaves,Espanol,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.4443,0.2876,0.2682,,,,,,
-D1-2627-Augsburg-FC_Koln,D1,2627,2026-12-05,Augsburg,FC Koln,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4628,0.2526,0.2846,,,,,,
-D1-2627-Ein_Frankfurt-Werder_Bremen,D1,2627,2026-12-05,Ein Frankfurt,Werder Bremen,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5031,0.2331,0.2637,,,,,,
-D1-2627-Freiburg-Hoffenheim,D1,2627,2026-12-05,Freiburg,Hoffenheim,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4567,0.2395,0.3038,,,,,,
-D1-2627-Leverkusen-M'gladbach,D1,2627,2026-12-05,Leverkusen,M'gladbach,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6818,0.1801,0.1381,,,,,,
-D1-2627-RB_Leipzig-Mainz,D1,2627,2026-12-05,RB Leipzig,Mainz,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6096,0.2073,0.1831,,,,,,
-D1-2627-Union_Berlin-Hamburg,D1,2627,2026-12-05,Union Berlin,Hamburg,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.3592,0.2703,0.3705,,,,,,
-E0-2627-Aston_Villa-Crystal_Palace,E0,2627,2026-12-05,Aston Villa,Crystal Palace,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5384,0.2363,0.2253,,,,,,
-E0-2627-Bournemouth-Hull,E0,2627,2026-12-05,Bournemouth,Hull,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6435,0.2096,0.1470,,,,,,
-E0-2627-Brentford-Man_City,E0,2627,2026-12-05,Brentford,Man City,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.2792,0.2452,0.4755,,,,,,
-E0-2627-Chelsea-Liverpool,E0,2627,2026-12-05,Chelsea,Liverpool,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.3443,0.2408,0.4149,,,,,,
-E0-2627-Leeds-Ipswich,E0,2627,2026-12-05,Leeds,Ipswich,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5889,0.2257,0.1854,,,,,,
-E0-2627-Man_United-Coventry,E0,2627,2026-12-05,Man United,Coventry,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5291,0.2276,0.2433,,,,,,
-E0-2627-Nott'm_Forest-Brighton,E0,2627,2026-12-05,Nott'm Forest,Brighton,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.3722,0.2677,0.3601,,,,,,
-F1-2627-Lens-Le_Havre,F1,2627,2026-12-05,Lens,Le Havre,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6519,0.2036,0.1445,,,,,,
-F1-2627-Lille-Auxerre,F1,2627,2026-12-05,Lille,Auxerre,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5538,0.2513,0.1949,,,,,,
-F1-2627-Monaco-Angers,F1,2627,2026-12-05,Monaco,Angers,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6539,0.2026,0.1435,,,,,,
-F1-2627-Paris_FC-Le_Mans,F1,2627,2026-12-05,Paris FC,Le Mans,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4898,0.2536,0.2566,,,,,,
-F1-2627-Strasbourg-Lorient,F1,2627,2026-12-05,Strasbourg,Lorient,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4592,0.2448,0.2960,,,,,,
-I1-2627-Frosinone-Inter,I1,2627,2026-12-05,Frosinone,Inter,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.1477,0.1793,0.6730,,,,,,
-I1-2627-Monza-Como,I1,2627,2026-12-05,Monza,Como,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.2285,0.2609,0.5107,,,,,,
-I1-2627-Napoli-Lecce,I1,2627,2026-12-05,Napoli,Lecce,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6732,0.2200,0.1068,,,,,,
-SP1-2627-Barcelona-Celta,SP1,2627,2026-12-05,Barcelona,Celta,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.7795,0.1343,0.0862,,,,,,
-SP1-2627-Santander-La_Coruna,SP1,2627,2026-12-05,Santander,La Coruna,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4625,0.2316,0.3058,,,,,,
-SP1-2627-Vallecano-Levante,SP1,2627,2026-12-05,Vallecano,Levante,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4579,0.2723,0.2698,,,,,,
-SP1-2627-Villarreal-Sociedad,SP1,2627,2026-12-05,Villarreal,Sociedad,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6117,0.1971,0.1912,,,,,,
-D1-2627-Elversberg-Stuttgart,D1,2627,2026-12-06,Elversberg,Stuttgart,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3195,0.2329,0.4476,,,,,,
-D1-2627-Schalke_04-Dortmund,D1,2627,2026-12-06,Schalke 04,Dortmund,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.1894,0.2467,0.5639,,,,,,
-E0-2627-Everton-Fulham,E0,2627,2026-12-06,Everton,Fulham,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3994,0.2950,0.3056,,,,,,
-E0-2627-Newcastle-Sunderland,E0,2627,2026-12-06,Newcastle,Sunderland,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.5352,0.2529,0.2119,,,,,,
-E0-2627-Tottenham-Arsenal,E0,2627,2026-12-06,Tottenham,Arsenal,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.1880,0.2516,0.5603,,,,,,
-F1-2627-Marseille-Nice,F1,2627,2026-12-06,Marseille,Nice,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.5469,0.2133,0.2398,,,,,,
-F1-2627-Rennes-Brest,F1,2627,2026-12-06,Rennes,Brest,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.4829,0.2206,0.2964,,,,,,
-F1-2627-Troyes-Lyon,F1,2627,2026-12-06,Troyes,Lyon,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.2882,0.2622,0.4496,,,,,,
-I1-2627-Genoa-Torino,I1,2627,2026-12-06,Genoa,Torino,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.4211,0.2959,0.2830,,,,,,
-I1-2627-Juventus-Udinese,I1,2627,2026-12-06,Juventus,Udinese,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.6313,0.2292,0.1396,,,,,,
-I1-2627-Lazio-Atalanta,I1,2627,2026-12-06,Lazio,Atalanta,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3931,0.2735,0.3334,,,,,,
-I1-2627-Milan-Parma,I1,2627,2026-12-06,Milan,Parma,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.6346,0.2267,0.1388,,,,,,
-SP1-2627-Ath_Bilbao-Real_Madrid,SP1,2627,2026-12-06,Ath Bilbao,Real Madrid,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.2372,0.2515,0.5112,,,,,,
-SP1-2627-Ath_Madrid-Betis,SP1,2627,2026-12-06,Ath Madrid,Betis,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.5771,0.2238,0.1991,,,,,,
-SP1-2627-Getafe-Valencia,SP1,2627,2026-12-06,Getafe,Valencia,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3714,0.3297,0.2989,,,,,,
-SP1-2627-Osasuna-Elche,SP1,2627,2026-12-06,Osasuna,Elche,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.4471,0.2686,0.2843,,,,,,
-I1-2627-Fiorentina-Cagliari,I1,2627,2026-12-07,Fiorentina,Cagliari,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.5095,0.2618,0.2286,,,,,,
-I1-2627-Venezia-Sassuolo,I1,2627,2026-12-07,Venezia,Sassuolo,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.4661,0.2473,0.2866,,,,,,
-SP1-2627-Sevilla-Malaga,SP1,2627,2026-12-07,Sevilla,Malaga,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.5159,0.2423,0.2418,,,,,,
+D1-2627-Bayern_Munich-Paderborn,D1,2627,2026-12-04,Bayern Munich,Paderborn,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.8793,0.0803,0.0404,H,1,0,0.7969,0.1193,0.0838
+F1-2627-Toulouse-Paris_SG,F1,2627,2026-12-04,Toulouse,Paris SG,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.2084,0.2225,0.5691,A,0,2,0.1367,0.1716,0.6916
+I1-2627-Bologna-Roma,I1,2627,2026-12-04,Bologna,Roma,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.2787,0.2653,0.4560,H,1,0,0.2375,0.2702,0.4923
+SP1-2627-Alaves-Espanol,SP1,2627,2026-12-04,Alaves,Espanol,dixon-coles,7de214e,19d7b45,2026-11-28T07:42:02Z,0.4443,0.2876,0.2682,D,2,2,0.5252,0.2663,0.2085
+D1-2627-Augsburg-FC_Koln,D1,2627,2026-12-05,Augsburg,FC Koln,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4628,0.2526,0.2846,H,2,0,0.4811,0.2405,0.2784
+D1-2627-Ein_Frankfurt-Werder_Bremen,D1,2627,2026-12-05,Ein Frankfurt,Werder Bremen,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5031,0.2331,0.2637,H,2,1,0.4668,0.2437,0.2896
+D1-2627-Freiburg-Hoffenheim,D1,2627,2026-12-05,Freiburg,Hoffenheim,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4567,0.2395,0.3038,D,1,1,0.5125,0.2387,0.2488
+D1-2627-Leverkusen-M'gladbach,D1,2627,2026-12-05,Leverkusen,M'gladbach,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6818,0.1801,0.1381,H,3,1,0.6859,0.1672,0.1468
+D1-2627-RB_Leipzig-Mainz,D1,2627,2026-12-05,RB Leipzig,Mainz,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6096,0.2073,0.1831,A,1,3,0.5497,0.2276,0.2227
+D1-2627-Union_Berlin-Hamburg,D1,2627,2026-12-05,Union Berlin,Hamburg,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.3592,0.2703,0.3705,A,1,2,0.4005,0.2764,0.3231
+E0-2627-Aston_Villa-Crystal_Palace,E0,2627,2026-12-05,Aston Villa,Crystal Palace,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5384,0.2363,0.2253,D,3,3,0.6034,0.2188,0.1778
+E0-2627-Bournemouth-Hull,E0,2627,2026-12-05,Bournemouth,Hull,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6435,0.2096,0.1470,A,0,2,0.7012,0.1891,0.1098
+E0-2627-Brentford-Man_City,E0,2627,2026-12-05,Brentford,Man City,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.2792,0.2452,0.4755,D,1,1,0.2811,0.2433,0.4756
+E0-2627-Chelsea-Liverpool,E0,2627,2026-12-05,Chelsea,Liverpool,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.3443,0.2408,0.4149,H,3,0,0.2824,0.2482,0.4693
+E0-2627-Leeds-Ipswich,E0,2627,2026-12-05,Leeds,Ipswich,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5889,0.2257,0.1854,H,2,1,0.6640,0.2041,0.1319
+E0-2627-Man_United-Coventry,E0,2627,2026-12-05,Man United,Coventry,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5291,0.2276,0.2433,H,3,1,0.5890,0.2244,0.1866
+E0-2627-Nott'm_Forest-Brighton,E0,2627,2026-12-05,Nott'm Forest,Brighton,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.3722,0.2677,0.3601,D,0,0,0.3083,0.2885,0.4032
+F1-2627-Lens-Le_Havre,F1,2627,2026-12-05,Lens,Le Havre,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6519,0.2036,0.1445,A,0,1,0.6887,0.1840,0.1273
+F1-2627-Lille-Auxerre,F1,2627,2026-12-05,Lille,Auxerre,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.5538,0.2513,0.1949,D,1,1,0.6842,0.1973,0.1185
+F1-2627-Monaco-Angers,F1,2627,2026-12-05,Monaco,Angers,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6539,0.2026,0.1435,H,2,1,0.7760,0.1469,0.0770
+F1-2627-Paris_FC-Le_Mans,F1,2627,2026-12-05,Paris FC,Le Mans,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4898,0.2536,0.2566,D,0,0,0.6605,0.1987,0.1408
+F1-2627-Strasbourg-Lorient,F1,2627,2026-12-05,Strasbourg,Lorient,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4592,0.2448,0.2960,A,0,2,0.4600,0.2793,0.2607
+I1-2627-Frosinone-Inter,I1,2627,2026-12-05,Frosinone,Inter,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.1477,0.1793,0.6730,D,4,4,0.1676,0.1863,0.6461
+I1-2627-Monza-Como,I1,2627,2026-12-05,Monza,Como,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.2285,0.2609,0.5107,H,2,0,0.1443,0.2013,0.6544
+I1-2627-Napoli-Lecce,I1,2627,2026-12-05,Napoli,Lecce,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6732,0.2200,0.1068,A,0,1,0.7137,0.1745,0.1119
+SP1-2627-Barcelona-Celta,SP1,2627,2026-12-05,Barcelona,Celta,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.7795,0.1343,0.0862,H,4,1,0.7998,0.1260,0.0742
+SP1-2627-Santander-La_Coruna,SP1,2627,2026-12-05,Santander,La Coruna,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4625,0.2316,0.3058,A,1,2,0.4016,0.2567,0.3417
+SP1-2627-Vallecano-Levante,SP1,2627,2026-12-05,Vallecano,Levante,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.4579,0.2723,0.2698,H,2,1,0.5203,0.2484,0.2313
+SP1-2627-Villarreal-Sociedad,SP1,2627,2026-12-05,Villarreal,Sociedad,dixon-coles,7de214e,96d4482,2026-11-29T07:19:43Z,0.6117,0.1971,0.1912,H,3,1,0.4830,0.2384,0.2786
+D1-2627-Elversberg-Stuttgart,D1,2627,2026-12-06,Elversberg,Stuttgart,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3195,0.2329,0.4476,H,5,2,0.3127,0.2405,0.4467
+D1-2627-Schalke_04-Dortmund,D1,2627,2026-12-06,Schalke 04,Dortmund,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.1894,0.2467,0.5639,A,0,1,0.1978,0.2326,0.5695
+E0-2627-Everton-Fulham,E0,2627,2026-12-06,Everton,Fulham,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3994,0.2950,0.3056,D,2,2,0.4208,0.2914,0.2878
+E0-2627-Newcastle-Sunderland,E0,2627,2026-12-06,Newcastle,Sunderland,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.5352,0.2529,0.2119,A,0,1,0.5477,0.2588,0.1934
+E0-2627-Tottenham-Arsenal,E0,2627,2026-12-06,Tottenham,Arsenal,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.1880,0.2516,0.5603,D,1,1,0.2465,0.2667,0.4867
+F1-2627-Marseille-Nice,F1,2627,2026-12-06,Marseille,Nice,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.5469,0.2133,0.2398,H,1,0,0.4543,0.2629,0.2828
+F1-2627-Rennes-Brest,F1,2627,2026-12-06,Rennes,Brest,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.4829,0.2206,0.2964,H,4,3,0.4959,0.2480,0.2561
+F1-2627-Troyes-Lyon,F1,2627,2026-12-06,Troyes,Lyon,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.2882,0.2622,0.4496,A,1,2,0.2538,0.2707,0.4755
+I1-2627-Genoa-Torino,I1,2627,2026-12-06,Genoa,Torino,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.4211,0.2959,0.2830,D,2,2,0.4175,0.3142,0.2684
+I1-2627-Juventus-Udinese,I1,2627,2026-12-06,Juventus,Udinese,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.6313,0.2292,0.1396,H,4,0,0.6483,0.2260,0.1257
+I1-2627-Lazio-Atalanta,I1,2627,2026-12-06,Lazio,Atalanta,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3931,0.2735,0.3334,D,2,2,0.4925,0.2425,0.2650
+I1-2627-Milan-Parma,I1,2627,2026-12-06,Milan,Parma,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.6346,0.2267,0.1388,H,1,0,0.7471,0.1629,0.0901
+SP1-2627-Ath_Bilbao-Real_Madrid,SP1,2627,2026-12-06,Ath Bilbao,Real Madrid,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.2372,0.2515,0.5112,D,1,1,0.1776,0.2056,0.6168
+SP1-2627-Ath_Madrid-Betis,SP1,2627,2026-12-06,Ath Madrid,Betis,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.5771,0.2238,0.1991,A,5,6,0.5861,0.2293,0.1846
+SP1-2627-Getafe-Valencia,SP1,2627,2026-12-06,Getafe,Valencia,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.3714,0.3297,0.2989,A,0,3,0.3540,0.3269,0.3191
+SP1-2627-Osasuna-Elche,SP1,2627,2026-12-06,Osasuna,Elche,dixon-coles,7de214e,507a236,2026-11-30T08:10:49Z,0.4471,0.2686,0.2843,H,2,0,0.5193,0.2655,0.2151
+I1-2627-Fiorentina-Cagliari,I1,2627,2026-12-07,Fiorentina,Cagliari,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.5095,0.2618,0.2286,H,3,1,0.5568,0.2516,0.1916
+I1-2627-Venezia-Sassuolo,I1,2627,2026-12-07,Venezia,Sassuolo,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.4661,0.2473,0.2866,H,2,1,0.4222,0.2827,0.2951
+SP1-2627-Sevilla-Malaga,SP1,2627,2026-12-07,Sevilla,Malaga,dixon-coles,7de214e,516bbab,2026-12-01T16:00:00Z,0.5159,0.2423,0.2418,H,6,1,0.6575,0.2009,0.1416
 UCL-2627-AEK-Galatasaray,UCL,2627,2026-12-08,AEK,Galatasaray,dixon-coles,7de214e+00a8b4b,6ced550,2026-12-02T00:06:01Z,0.4026,0.2549,0.3425,,,,,,
 UCL-2627-Aston_Villa-Paris_SG,UCL,2627,2026-12-08,Aston Villa,Paris SG,dixon-coles,7de214e+00a8b4b,6ced550,2026-12-02T00:06:01Z,0.3272,0.2417,0.4311,,,,,,
 UCL-2627-Barcelona-Man_City,UCL,2627,2026-12-08,Barcelona,Man City,dixon-coles,7de214e+00a8b4b,6ced550,2026-12-02T00:06:01Z,0.4844,0.2119,0.3037,,,,,,
@@ -504,3 +504,7 @@ SP1-2627-Ath_Madrid-Valencia,SP1,2627,2026-12-13,Ath Madrid,Valencia,dixon-coles
 SP1-2627-La_Coruna-Ath_Bilbao,SP1,2627,2026-12-13,La Coruna,Ath Bilbao,dixon-coles,7de214e,44ca6e0,2026-12-07T07:59:58Z,0.3378,0.2760,0.3862,,,,,,
 SP1-2627-Real_Madrid-Osasuna,SP1,2627,2026-12-13,Real Madrid,Osasuna,dixon-coles,7de214e,44ca6e0,2026-12-07T07:59:58Z,0.7619,0.1536,0.0845,,,,,,
 SP1-2627-Sociedad-Getafe,SP1,2627,2026-12-13,Sociedad,Getafe,dixon-coles,7de214e,44ca6e0,2026-12-07T07:59:58Z,0.4945,0.2799,0.2255,,,,,,
+E0-2627-Hull-Tottenham,E0,2627,2026-12-14,Hull,Tottenham,dixon-coles,7de214e,e983b4e,2026-12-08T10:54:07Z,0.3046,0.2704,0.4250,,,,,,
+I1-2627-Atalanta-Genoa,I1,2627,2026-12-14,Atalanta,Genoa,dixon-coles,7de214e,e983b4e,2026-12-08T10:54:07Z,0.5684,0.2444,0.1872,,,,,,
+I1-2627-Juventus-Monza,I1,2627,2026-12-14,Juventus,Monza,dixon-coles,7de214e,e983b4e,2026-12-08T10:54:07Z,0.6362,0.2236,0.1402,,,,,,
+SP1-2627-Espanol-Celta,SP1,2627,2026-12-14,Espanol,Celta,dixon-coles,7de214e,e983b4e,2026-12-08T10:54:07Z,0.3800,0.2874,0.3326,,,,,,
