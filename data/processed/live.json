@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T12:32:50Z",
+ "updated": "2026-12-24T05:58:14Z",
  "since": "2026-10-20T19:12:01Z",
- "n_predictions": 516,
- "n_matches": 412,
- "n_pending": 13,
+ "n_predictions": 523,
+ "n_matches": 419,
+ "n_pending": 20,
  "all": {
   "n": 399,
   "model": {
