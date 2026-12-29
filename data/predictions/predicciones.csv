@@ -547,16 +547,16 @@ SP1-2627-La_Coruna-Real_Madrid,SP1,2627,2026-12-20,La Coruna,Real Madrid,dixon-c
 SP1-2627-Vallecano-Malaga,SP1,2627,2026-12-20,Vallecano,Malaga,dixon-coles,7de214e,ca43ccd,2026-12-14T13:57:36Z,0.5142,0.2568,0.2289,H,3,2,0.6306,0.2112,0.1582
 E0-2627-Chelsea-Aston_Villa,E0,2627,2026-12-21,Chelsea,Aston Villa,dixon-coles,7de214e,03d677b,2026-12-15T19:30:03Z,0.4493,0.2387,0.3120,A,0,2,0.4688,0.2540,0.2772
 SP1-2627-Ath_Bilbao-Betis,SP1,2627,2026-12-21,Ath Bilbao,Betis,dixon-coles,7de214e,03d677b,2026-12-15T19:30:03Z,0.4634,0.2559,0.2807,H,2,1,0.5083,0.2468,0.2449
-E0-2627-Aston_Villa-Leeds,E0,2627,2026-12-26,Aston Villa,Leeds,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.4198,0.2672,0.3130,,,,,,
-E0-2627-Everton-Sunderland,E0,2627,2026-12-26,Everton,Sunderland,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.4583,0.2992,0.2425,,,,,,
-E0-2627-Fulham-Brighton,E0,2627,2026-12-26,Fulham,Brighton,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.3356,0.2762,0.3882,,,,,,
-E0-2627-Hull-Liverpool,E0,2627,2026-12-26,Hull,Liverpool,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.1990,0.2326,0.5684,,,,,,
-E0-2627-Ipswich-Brentford,E0,2627,2026-12-26,Ipswich,Brentford,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.2782,0.2400,0.4819,,,,,,
-E0-2627-Newcastle-Man_City,E0,2627,2026-12-26,Newcastle,Man City,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.2737,0.2427,0.4837,,,,,,
-E0-2627-Tottenham-Bournemouth,E0,2627,2026-12-26,Tottenham,Bournemouth,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.3781,0.2621,0.3598,,,,,,
-E0-2627-Coventry-Chelsea,E0,2627,2026-12-27,Coventry,Chelsea,dixon-coles,7de214e,51e87a2,2026-12-21T05:30:19Z,0.3187,0.2404,0.4409,,,,,,
-E0-2627-Crystal_Palace-Arsenal,E0,2627,2026-12-27,Crystal Palace,Arsenal,dixon-coles,7de214e,51e87a2,2026-12-21T05:30:19Z,0.1592,0.2337,0.6071,,,,,,
-E0-2627-Man_United-Nott'm_Forest,E0,2627,2026-12-27,Man United,Nott'm Forest,dixon-coles,7de214e,51e87a2,2026-12-21T05:30:19Z,0.4378,0.2540,0.3082,,,,,,
+E0-2627-Aston_Villa-Leeds,E0,2627,2026-12-26,Aston Villa,Leeds,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.4198,0.2672,0.3130,H,2,0,0.4456,0.2707,0.2837
+E0-2627-Everton-Sunderland,E0,2627,2026-12-26,Everton,Sunderland,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.4583,0.2992,0.2425,A,0,2,0.5313,0.2664,0.2022
+E0-2627-Fulham-Brighton,E0,2627,2026-12-26,Fulham,Brighton,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.3356,0.2762,0.3882,A,0,4,0.2016,0.2446,0.5538
+E0-2627-Hull-Liverpool,E0,2627,2026-12-26,Hull,Liverpool,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.1990,0.2326,0.5684,D,1,1,0.1879,0.2175,0.5946
+E0-2627-Ipswich-Brentford,E0,2627,2026-12-26,Ipswich,Brentford,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.2782,0.2400,0.4819,D,0,0,0.2077,0.2299,0.5624
+E0-2627-Newcastle-Man_City,E0,2627,2026-12-26,Newcastle,Man City,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.2737,0.2427,0.4837,A,1,2,0.2530,0.2503,0.4967
+E0-2627-Tottenham-Bournemouth,E0,2627,2026-12-26,Tottenham,Bournemouth,dixon-coles,7de214e,9637312,2026-12-20T04:54:23Z,0.3781,0.2621,0.3598,H,1,0,0.4371,0.2660,0.2969
+E0-2627-Coventry-Chelsea,E0,2627,2026-12-27,Coventry,Chelsea,dixon-coles,7de214e,51e87a2,2026-12-21T05:30:19Z,0.3187,0.2404,0.4409,A,1,3,0.1740,0.2225,0.6034
+E0-2627-Crystal_Palace-Arsenal,E0,2627,2026-12-27,Crystal Palace,Arsenal,dixon-coles,7de214e,51e87a2,2026-12-21T05:30:19Z,0.1592,0.2337,0.6071,D,1,1,0.1355,0.1976,0.6669
+E0-2627-Man_United-Nott'm_Forest,E0,2627,2026-12-27,Man United,Nott'm Forest,dixon-coles,7de214e,51e87a2,2026-12-21T05:30:19Z,0.4378,0.2540,0.3082,H,2,0,0.4849,0.2509,0.2642
 E0-2627-Everton-Man_City,E0,2627,2026-12-29,Everton,Man City,dixon-coles,7de214e,f29f253,2026-12-23T05:55:15Z,0.2230,0.2559,0.5211,,,,,,
 E0-2627-Hull-Leeds,E0,2627,2026-12-29,Hull,Leeds,dixon-coles,7de214e,f29f253,2026-12-23T05:55:15Z,0.2418,0.2748,0.4833,,,,,,
 E0-2627-Tottenham-Brighton,E0,2627,2026-12-29,Tottenham,Brighton,dixon-coles,7de214e,f29f253,2026-12-23T05:55:15Z,0.3383,0.2656,0.3962,,,,,,
@@ -605,3 +605,4 @@ SP1-2627-Malaga-Elche,SP1,2627,2027-01-03,Malaga,Elche,dixon-coles,7de214e,bb5b9
 SP1-2627-Real_Madrid-Getafe,SP1,2627,2027-01-03,Real Madrid,Getafe,dixon-coles,7de214e,bb5b94e,2026-12-28T06:16:46Z,0.7518,0.1776,0.0706,,,,,,
 SP1-2627-Santander-Ath_Bilbao,SP1,2627,2027-01-03,Santander,Ath Bilbao,dixon-coles,7de214e,bb5b94e,2026-12-28T06:16:46Z,0.3211,0.2359,0.4430,,,,,,
 SP1-2627-Villarreal-Sevilla,SP1,2627,2027-01-03,Villarreal,Sevilla,dixon-coles,7de214e,bb5b94e,2026-12-28T06:16:46Z,0.6121,0.2074,0.1805,,,,,,
+SP1-2627-Betis-Alaves,SP1,2627,2027-01-04,Betis,Alaves,dixon-coles,7de214e,beffc8d,2026-12-29T06:59:45Z,0.5194,0.2431,0.2375,,,,,,
