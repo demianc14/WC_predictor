@@ -692,7 +692,11 @@
    "tbc": false,
    "home": "Hull",
    "away": "Leeds",
-   "odds": null,
+   "odds": [
+    4.56,
+    3.54,
+    1.79
+   ],
    "model": [
     0.2461,
     0.2758,
@@ -706,7 +710,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.2068,
+    0.2664,
+    0.5268
+   ]
   },
   {
    "day": "2026-12-29",
@@ -714,7 +722,11 @@
    "tbc": false,
    "home": "Tottenham",
    "away": "Brighton",
-   "odds": null,
+   "odds": [
+    3.14,
+    3.41,
+    2.23
+   ],
    "model": [
     0.3273,
     0.2648,
@@ -728,7 +740,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.3004,
+    0.2766,
+    0.423
+   ]
   },
   {
    "day": "2026-12-29",
@@ -736,7 +752,11 @@
    "tbc": false,
    "home": "Everton",
    "away": "Man City",
-   "odds": null,
+   "odds": [
+    5.04,
+    4.24,
+    1.59
+   ],
    "model": [
     0.2164,
     0.2534,
@@ -750,7 +770,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.1866,
+    0.2218,
+    0.5915
+   ]
   },
   {
    "day": "2026-12-30",
@@ -758,7 +782,11 @@
    "tbc": false,
    "home": "Coventry",
    "away": "Brentford",
-   "odds": null,
+   "odds": [
+    4.19,
+    3.93,
+    1.75
+   ],
    "model": [
     0.3167,
     0.247,
@@ -772,7 +800,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.2242,
+    0.239,
+    0.5368
+   ]
   },
   {
    "day": "2026-12-30",
@@ -780,7 +812,11 @@
    "tbc": false,
    "home": "Crystal Palace",
    "away": "Bournemouth",
-   "odds": null,
+   "odds": [
+    3.46,
+    3.69,
+    1.98
+   ],
    "model": [
     0.3325,
     0.2608,
@@ -794,7 +830,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.2714,
+    0.2544,
+    0.4742
+   ]
   },
   {
    "day": "2026-12-30",
@@ -802,7 +842,11 @@
    "tbc": false,
    "home": "Fulham",
    "away": "Arsenal",
-   "odds": null,
+   "odds": [
+    6.32,
+    4.36,
+    1.47
+   ],
    "model": [
     0.1807,
     0.2544,
@@ -816,7 +860,11 @@
     0,
     1
    ],
-   "market": null
+   "market": [
+    0.1482,
+    0.2148,
+    0.637
+   ]
   },
   {
    "day": "2026-12-30",
@@ -824,7 +872,11 @@
    "tbc": false,
    "home": "Man United",
    "away": "Sunderland",
-   "odds": null,
+   "odds": [
+    1.55,
+    4.29,
+    5.36
+   ],
    "model": [
     0.5264,
     0.2525,
@@ -838,7 +890,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.6059,
+    0.2189,
+    0.1752
+   ]
   },
   {
    "day": "2026-12-30",
@@ -846,7 +902,11 @@
    "tbc": false,
    "home": "Newcastle",
    "away": "Nott'm Forest",
-   "odds": null,
+   "odds": [
+    2.07,
+    3.49,
+    3.38
+   ],
    "model": [
     0.4553,
     0.2577,
@@ -860,7 +920,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.4534,
+    0.2689,
+    0.2777
+   ]
   },
   {
    "day": "2026-12-30",
@@ -868,7 +932,11 @@
    "tbc": false,
    "home": "Aston Villa",
    "away": "Liverpool",
-   "odds": null,
+   "odds": [
+    2.52,
+    3.79,
+    2.47
+   ],
    "model": [
     0.3761,
     0.2474,
@@ -882,7 +950,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.3724,
+    0.2476,
+    0.38
+   ]
   },
   {
    "day": "2026-12-30",
@@ -890,7 +962,11 @@
    "tbc": false,
    "home": "Ipswich",
    "away": "Chelsea",
-   "odds": null,
+   "odds": [
+    4.96,
+    4.18,
+    1.61
+   ],
    "model": [
     0.2845,
     0.2371,
@@ -904,7 +980,11 @@
     1,
     1
    ],
-   "market": null
+   "market": [
+    0.1898,
+    0.2253,
+    0.5849
+   ]
   },
   {
    "day": "2027-01-01",
